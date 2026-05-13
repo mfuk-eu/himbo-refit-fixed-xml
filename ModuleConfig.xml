@@ -1,0 +1,611 @@
+<!-- Created with FOMOD Creation Tool 1.7.0.37 [http://www.nexusmods.com/fallout4/mods/6821] --> 
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd"> 
+	<moduleName>DX Refits for HIMBO</moduleName> 
+	<moduleImage path="images\menu.jpg" /> 
+	<requiredInstallFiles> 
+		<folder source="Base" destination="" /> 
+	</requiredInstallFiles> 
+	<installSteps order="Explicit"> 
+		<installStep name="Instructions"> 
+			<optionalFileGroups order="Explicit"> 
+				<group name="Base Files" type="SelectExactlyOne"> 
+					<plugins order="Explicit"> 
+						<plugin name="Base Files"> 
+							<description>
+<![CDATA[
+23 of DeserterX's original outfits refitted for HIMBO. Includes all original variants, some male-exclusive bonuses, and ESL-flagged replacer plugins.
+
+The FOMOD auto-detects which DeserterX mods you have installed, but you can select as many as you want.]]>
+							</description>
+							<image path="images\menu.jpg" />
+							<typeDescriptor> 
+								<type name="Optional"/> 
+							</typeDescriptor> 							
+						</plugin> 
+					</plugins> 
+				</group> 
+			</optionalFileGroups> 
+		</installStep>
+		<installStep name="Outfit Selection"> 
+			<optionalFileGroups order="Explicit"> 
+				<group name="Outfits" type="SelectAny"> 
+					<plugins order="Explicit"> 
+						<plugin name="Ancient Draugr"> 
+							<description>
+							<![CDATA[
+Requires DX Ancient Draugr mod for textures.]]>
+							</description> 
+							<image path="images\draugr.jpg" /> 
+							<files> 
+								<folder source="DX Ancient Draugr" destination="" priority="1" /> 
+							</files> 
+							<typeDescriptor> 
+								<dependencyType> 
+									<defaultType name="Optional"/> 
+									<patterns> 
+										<pattern> 
+											<dependencies operator="And"> 
+												<fileDependency file="AncientDraugr.esp" state="Active"/>  
+											</dependencies> 
+											<type name="Recommended"/> 
+										</pattern> 
+									</patterns> 
+								</dependencyType> 
+							</typeDescriptor> 
+						</plugin> 
+						<plugin name="Black Widow"> 
+							<description>
+							<![CDATA[
+Requires DX Black Widow mod for textures. 
+
+Please note that due to a building issue, the collar is single-weight and prebuilt. It will fit best at low weights.]]>
+							</description> 
+							<image path="images\blackwidow.jpg" /> 
+							<files> 
+								<folder source="DX Black Widow" destination="" priority="1" /> 
+							</files> 
+							<typeDescriptor> 
+								<dependencyType> 
+									<defaultType name="Optional"/> 
+									<patterns> 
+										<pattern> 
+											<dependencies operator="And"> 
+												<fileDependency file="Black Widow Outfit.esp" state="Active"/>  
+											</dependencies> 
+											<type name="Recommended"/> 
+										</pattern> 
+									</patterns> 
+								</dependencyType> 
+							</typeDescriptor> 
+						</plugin> 
+						<plugin name="Cassandra Apocrypha"> 
+							<description>
+							<![CDATA[
+Requires DX Cassandra Apocrypha mod for textures.]]>
+							</description> 
+							<image path="images\apocrypha.jpg" /> 
+							<files> 
+								<folder source="DX Cassandra Apocrypha" destination="" priority="1" /> 
+							</files> 
+							<typeDescriptor> 
+								<dependencyType> 
+									<defaultType name="Optional"/> 
+									<patterns> 
+										<pattern> 
+											<dependencies operator="And"> 
+												<fileDependency file="Cassandra Apocrypha UNP.esp" state="Active"/>  
+											</dependencies> 
+											<type name="Recommended"/> 
+										</pattern> 
+									</patterns> 
+								</dependencyType> 
+							</typeDescriptor> 
+						</plugin> 
+						<plugin name="Cassandra Frost Witch"> 
+							<description>
+							<![CDATA[
+Requires DX Cassandra Frost Witch mod for textures.]]>
+							</description> 
+							<image path="images\frostwitch.jpg" /> 
+							<files> 
+								<folder source="DX Cassandra Frost Witch" destination="" priority="1" /> 
+							</files> 
+							<typeDescriptor> 
+								<dependencyType> 
+									<defaultType name="Optional"/> 
+									<patterns> 
+										<pattern> 
+											<dependencies operator="And"> 
+												<fileDependency file="Cassandra Frost Witch.esp" state="Active"/>  
+											</dependencies> 
+											<type name="Recommended"/> 
+										</pattern> 
+									</patterns> 
+								</dependencyType> 
+							</typeDescriptor> 
+						</plugin> 						
+						<plugin name="Celes Mercy"> 
+							<description>
+							<![CDATA[
+Requires DX Celes Mercy mod for textures.]]>
+							</description> 
+							<image path="images\mercy.jpg" /> 
+							<files> 
+								<folder source="DX Celes Mercy" destination="" priority="1" /> 
+							</files> 
+							<typeDescriptor> 
+								<dependencyType> 
+									<defaultType name="Optional"/> 
+									<patterns> 
+										<pattern> 
+											<dependencies operator="And"> 
+												<fileDependency file="Celes Mercy.esp" state="Active"/>  
+											</dependencies> 
+											<type name="Recommended"/> 
+										</pattern> 
+									</patterns> 
+								</dependencyType> 
+							</typeDescriptor> 
+						</plugin> 						
+						<plugin name="Celes Nightingale"> 
+							<description>
+							<![CDATA[
+Requires DX Celes Nightingale mod for textures.]]>
+							</description> 
+							<image path="images\nightingale.jpg" /> 
+							<files> 
+								<folder source="DX Celes Nightingale" destination="" priority="1" /> 
+							</files> 
+							<typeDescriptor> 
+								<dependencyType> 
+									<defaultType name="Optional"/> 
+									<patterns> 
+										<pattern> 
+											<dependencies operator="And"> 
+												<fileDependency file="Celes Nightingale Armor.esp" state="Active"/>  
+											</dependencies> 
+											<type name="Recommended"/> 
+										</pattern> 
+									</patterns> 
+								</dependencyType> 
+							</typeDescriptor> 
+						</plugin> 
+						<plugin name="Celes Rogue"> 
+							<description>
+							<![CDATA[
+Requires DX Celes Rogue mod for textures.]]>
+							</description> 
+							<image path="images\rogue.jpg" /> 
+							<files> 
+								<folder source="DX Celes Rogue" destination="" priority="1" /> 
+							</files> 
+							<typeDescriptor> 
+								<dependencyType> 
+									<defaultType name="Optional"/> 
+									<patterns> 
+										<pattern> 
+											<dependencies operator="And"> 
+												<fileDependency file="Celes Rogue Armor UNP.esp" state="Active"/>  
+											</dependencies> 
+											<type name="Recommended"/> 
+										</pattern> 
+									</patterns> 
+								</dependencyType> 
+							</typeDescriptor> 
+						</plugin> 
+						<plugin name="Christmas Bunny"> 
+							<description>
+							<![CDATA[
+Requires DX Christmas Bunny mod for textures.]]>
+							</description> 
+							<image path="images\christmasbunny.jpg" /> 
+							<files> 
+								<folder source="DX Christmas Bunny" destination="" priority="1" /> 
+							</files> 
+							<typeDescriptor> 
+								<dependencyType> 
+									<defaultType name="Optional"/> 
+									<patterns> 
+										<pattern> 
+											<dependencies operator="And"> 
+												<fileDependency file="DX Christmas Bunny Outfit.esp" state="Active"/>  
+											</dependencies> 
+											<type name="Recommended"/> 
+										</pattern> 
+									</patterns> 
+								</dependencyType> 
+							</typeDescriptor> 
+						</plugin> 
+						<plugin name="Crimson Blood"> 
+							<description>
+							<![CDATA[
+Requires DX Crimson Blood mod for textures. 
+
+Please note that due to a building issue, the collar is single-weight and prebuilt. It will fit best at low weights.]]>
+							</description> 
+							<image path="images\crimsonblood.jpg" /> 
+							<files> 
+								<folder source="DX Crimson Blood" destination="" priority="1" /> 
+							</files> 
+							<typeDescriptor> 
+								<dependencyType> 
+									<defaultType name="Optional"/> 
+									<patterns> 
+										<pattern> 
+											<dependencies operator="And"> 
+												<fileDependency file="Crimson Blood Armor.esp" state="Active"/>  
+											</dependencies> 
+											<type name="Recommended"/> 
+										</pattern> 
+									</patterns> 
+								</dependencyType> 
+							</typeDescriptor> 
+						</plugin> 
+						<plugin name="Daedric Reaper"> 
+							<description>
+							<![CDATA[
+Requires DX Daedric Reaper mod for textures.]]>
+							</description> 
+							<image path="images\reaper.jpg" /> 
+							<files> 
+								<folder source="DX Daedric Reaper" destination="" priority="1" /> 
+							</files> 
+							<typeDescriptor> 
+								<dependencyType> 
+									<defaultType name="Optional"/> 
+									<patterns> 
+										<pattern> 
+											<dependencies operator="And"> 
+												<fileDependency file="Daedric Reaper Armor.esp" state="Active"/>  
+											</dependencies> 
+											<type name="Recommended"/> 
+										</pattern> 
+									</patterns> 
+								</dependencyType> 
+							</typeDescriptor> 
+						</plugin> 
+						<plugin name="Daughter of the Sea"> 
+							<description>
+							<![CDATA[
+Requires DX Daughter of the Sea mod for textures.]]>
+							</description> 
+							<image path="images\seadaughter.jpg" /> 
+							<files> 
+								<folder source="DX Daughter of the Sea" destination="" priority="1" /> 
+							</files> 
+							<typeDescriptor> 
+								<dependencyType> 
+									<defaultType name="Optional"/> 
+									<patterns> 
+										<pattern> 
+											<dependencies operator="And"> 
+												<fileDependency file="DX Daughter of the Sea.esp" state="Active"/>  
+											</dependencies> 
+											<type name="Recommended"/> 
+										</pattern> 
+									</patterns> 
+								</dependencyType> 
+							</typeDescriptor> 
+						</plugin> 
+						<plugin name="Gwelda Dawnguard"> 
+							<description>
+							<![CDATA[
+Requires DX Gwelda Dawnguard mod for textures.]]>
+							</description> 
+							<image path="images\dawnguard.jpg" /> 
+							<files> 
+								<folder source="DX Gwelda Dawnguard" destination="" priority="1" /> 
+							</files> 
+							<typeDescriptor> 
+								<dependencyType> 
+									<defaultType name="Optional"/> 
+									<patterns> 
+										<pattern> 
+											<dependencies operator="And"> 
+												<fileDependency file="Gwelda Dawnguard Armor.esp" state="Active"/>  
+											</dependencies> 
+											<type name="Recommended"/> 
+										</pattern> 
+									</patterns> 
+								</dependencyType> 
+							</typeDescriptor> 
+						</plugin> 
+						<plugin name="Gwelda Red Riding Hood"> 
+							<description>
+							<![CDATA[
+Requires DX Gwelda Red Riding Hood mod for textures.]]>
+							</description> 
+							<image path="images\redhood.jpg" /> 
+							<files> 
+								<folder source="DX Gwelda Red Riding Hood" destination="" priority="1" /> 
+							</files> 
+							<typeDescriptor> 
+								<dependencyType> 
+									<defaultType name="Optional"/> 
+									<patterns> 
+										<pattern> 
+											<dependencies operator="And"> 
+												<fileDependency file="Gwelda Red Riding Hood.esp" state="Active"/>  
+											</dependencies> 
+											<type name="Recommended"/> 
+										</pattern> 
+									</patterns> 
+								</dependencyType> 
+							</typeDescriptor> 
+						</plugin> 
+						<plugin name="Gwelda Vampire"> 
+							<description>
+							<![CDATA[
+Requires DX Gwelda Vampire mod for textures.]]>
+							</description> 
+							<image path="images\vampire.jpg" /> 
+							<files> 
+								<folder source="DX Gwelda Vampire" destination="" priority="1" /> 
+							</files> 
+							<typeDescriptor> 
+								<dependencyType> 
+									<defaultType name="Optional"/> 
+									<patterns> 
+										<pattern> 
+											<dependencies operator="And"> 
+												<fileDependency file="Gwelda Vampire.esp" state="Active"/>  
+											</dependencies> 
+											<type name="Recommended"/> 
+										</pattern> 
+									</patterns> 
+								</dependencyType> 
+							</typeDescriptor> 
+						</plugin> 
+						<plugin name="Gwelda Witch"> 
+							<description>
+							<![CDATA[
+Requires DX Gwelda Witch mod for textures.]]>
+							</description> 
+							<image path="images\witch.jpg" /> 
+							<files> 
+								<folder source="DX Gwelda Witch" destination="" priority="1" /> 
+							</files> 
+							<typeDescriptor> 
+								<dependencyType> 
+									<defaultType name="Optional"/> 
+									<patterns> 
+										<pattern> 
+											<dependencies operator="And"> 
+												<fileDependency file="Gwelda Witch.esp" state="Active"/>  
+											</dependencies> 
+											<type name="Recommended"/> 
+										</pattern> 
+									</patterns> 
+								</dependencyType> 
+							</typeDescriptor> 
+						</plugin> 
+						<plugin name="Merta Assassin"> 
+							<description>
+							<![CDATA[
+Requires DX Merta Assassin mod for textures.]]>
+							</description> 
+							<image path="images\assassin.jpg" /> 
+							<files> 
+								<folder source="DX Merta Assassin" destination="" priority="1" /> 
+							</files> 
+							<typeDescriptor> 
+								<dependencyType> 
+									<defaultType name="Optional"/> 
+									<patterns> 
+										<pattern> 
+											<dependencies operator="And"> 
+												<fileDependency file="Merta Assassin Armor.esp" state="Active"/>  
+											</dependencies> 
+											<type name="Recommended"/> 
+										</pattern> 
+									</patterns> 
+								</dependencyType> 
+							</typeDescriptor> 
+						</plugin> 
+						<plugin name="Merta Black Rose"> 
+							<description>
+							<![CDATA[
+Requires DX Merta Black Rose mod for textures.]]>
+							</description> 
+							<image path="images\blackrose.jpg" /> 
+							<files> 
+								<folder source="DX Merta Black Rose" destination="" priority="1" /> 
+							</files> 
+							<typeDescriptor> 
+								<dependencyType> 
+									<defaultType name="Optional"/> 
+									<patterns> 
+										<pattern> 
+											<dependencies operator="And"> 
+												<fileDependency file="Merta Black Rose Armor.esp" state="Active"/>  
+											</dependencies> 
+											<type name="Recommended"/> 
+										</pattern> 
+									</patterns> 
+								</dependencyType> 
+							</typeDescriptor> 
+						</plugin> 
+						<plugin name="Necromancer"> 
+							<description>
+							<![CDATA[
+Requires DX Necromancer mod for textures.]]>
+							</description> 
+							<image path="images\necromancer.jpg" /> 
+							<files> 
+								<folder source="DX Necromancer" destination="" priority="1" /> 
+							</files> 
+							<typeDescriptor> 
+								<dependencyType> 
+									<defaultType name="Optional"/> 
+									<patterns> 
+										<pattern> 
+											<dependencies operator="And"> 
+												<fileDependency file="DX Necromancer Robes.esp" state="Active"/>  
+											</dependencies> 
+											<type name="Recommended"/> 
+										</pattern> 
+									</patterns> 
+								</dependencyType> 
+							</typeDescriptor> 
+						</plugin> 
+						<plugin name="Sotteta Huntress"> 
+							<description>
+							<![CDATA[
+Requires DX Sotteta Huntress mod for textures.]]>
+							</description> 
+							<image path="images\huntress.jpg" /> 
+							<files> 
+								<folder source="DX Sotteta Huntress" destination="" priority="1" /> 
+							</files> 
+							<typeDescriptor> 
+								<dependencyType> 
+									<defaultType name="Optional"/> 
+									<patterns> 
+										<pattern> 
+											<dependencies operator="And"> 
+												<fileDependency file="Sotteta Huntress Armor.esp" state="Active"/>  
+											</dependencies> 
+											<type name="Recommended"/> 
+										</pattern> 
+									</patterns> 
+								</dependencyType> 
+							</typeDescriptor> 
+						</plugin> 
+						<plugin name="Succubus"> 
+							<description>
+							<![CDATA[
+Requires DX Succubus mod for textures.]]>
+							</description> 
+							<image path="images\succubus.jpg" /> 
+							<files> 
+								<folder source="DX Succubus" destination="" priority="1" /> 
+							</files> 
+							<typeDescriptor> 
+								<dependencyType> 
+									<defaultType name="Optional"/> 
+									<patterns> 
+										<pattern> 
+											<dependencies operator="And"> 
+												<fileDependency file="DX Succubus Armor.esp" state="Active"/>  
+											</dependencies> 
+											<type name="Recommended"/> 
+										</pattern> 
+									</patterns> 
+								</dependencyType> 
+							</typeDescriptor> 
+						</plugin> 
+						<plugin name="Tembtra Thief"> 
+							<description>
+							<![CDATA[
+Requires DX Tembtra Thief mod for textures.]]>
+							</description> 
+							<image path="images\thief.jpg" /> 
+							<files> 
+								<folder source="DX Tembtra Thief" destination="" priority="1" /> 
+							</files> 
+							<typeDescriptor> 
+								<dependencyType> 
+									<defaultType name="Optional"/> 
+									<patterns> 
+										<pattern> 
+											<dependencies operator="And"> 
+												<fileDependency file="Tembtra Thief Armor.esp" state="Active"/>  
+											</dependencies> 
+											<type name="Recommended"/> 
+										</pattern> 
+									</patterns> 
+								</dependencyType> 
+							</typeDescriptor> 
+						</plugin> 
+						<plugin name="Wild Huntress"> 
+							<description>
+							<![CDATA[
+Requires DX Wild Huntress mod for textures.]]>
+							</description> 
+							<image path="images\wildhuntress.jpg" /> 
+							<files> 
+								<folder source="DX Wild Huntress" destination="" priority="1" /> 
+							</files> 
+							<typeDescriptor> 
+								<dependencyType> 
+									<defaultType name="Optional"/> 
+									<patterns> 
+										<pattern> 
+											<dependencies operator="And"> 
+												<fileDependency file="WildHuntress.esp" state="Active"/>  
+											</dependencies> 
+											<type name="Recommended"/> 
+										</pattern> 
+									</patterns> 
+								</dependencyType> 
+							</typeDescriptor> 
+						</plugin> 						
+							<plugin name="Witch Hunter"> 
+							<description>
+							<![CDATA[
+Requires DX Witch Hunter mod for textures.]]>
+							</description> 
+							<image path="images\witchhunter.jpg" /> 
+							<files> 
+								<folder source="DX Witch Hunter" destination="" priority="1" /> 
+							</files> 
+							<typeDescriptor> 
+								<dependencyType> 
+									<defaultType name="Optional"/> 
+									<patterns> 
+										<pattern> 
+											<dependencies operator="And"> 
+												<fileDependency file="DX Witch Hunter Armor.esp" state="Active"/>  
+											</dependencies> 
+											<type name="Recommended"/> 
+										</pattern> 
+									</patterns> 
+								</dependencyType> 
+							</typeDescriptor> 
+							</plugin> 					
+					</plugins> 
+				</group> 
+			</optionalFileGroups> 
+		</installStep> 
+		<installStep name="Optional Craftable Bare Body"> 
+			<optionalFileGroups order="Explicit">  
+				<group name="BodySlide" type="SelectAny"> 
+					<plugins order="Explicit"> 
+						<plugin name="Optional Craftable Bare Body (ESPFE)"> 
+							<description><![CDATA[
+Normally, equipping accessories without a body piece results in clipping (left). This optional ESL-flagged plugin adds a craftable naked body that can be equipped instead so topless outfits will still fit (right). 
+
+A "Bare Body" requires one leather strip at any forge.]]>
+							</description> 
+							<image path="images\barebody.jpg" /> 
+							<files> 
+								<folder source="Bare Body for DX Outfits" destination="" priority="1" /> 
+							</files>
+							<typeDescriptor> 
+								<type name="Optional"/> 
+							</typeDescriptor> 
+						</plugin>
+					</plugins> 
+				</group> 
+			</optionalFileGroups> 
+		</installStep>
+		<installStep name="BodySlide"> 
+			<optionalFileGroups order="Explicit">  
+				<group name="BodySlide" type="SelectExactlyOne"> 
+					<plugins order="Explicit"> 
+						<plugin name="Remember to Build in BodySlide"> 
+							<description><![CDATA[
+Make sure to build the meshes in BodySlide. Outfits can be batch built by selecting the DX HIMBO Refits group, or by searching for HIMBO.]]>
+							</description> 
+							<image path="images\bodyslide.jpg" />
+							 <files></files>
+							<typeDescriptor> 
+								<type name="Optional"/> 
+							</typeDescriptor> 
+						</plugin>
+					</plugins> 
+				</group> 
+			</optionalFileGroups> 
+		</installStep> 
+	</installSteps> 
+</config>
